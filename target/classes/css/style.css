@@ -1,0 +1,17 @@
+.contenedor {
+    -fx-background-color: #f0f4f8;
+}
+
+.titulo {
+    -fx-font-size: 22px;
+    -fx-font-weight: bold;
+}
+
+.boton {
+    -fx-font-size: 14px;
+    -fx-padding: 10px;
+}
+
+.mensaje {
+    -fx-font-size: 14px;
+}
